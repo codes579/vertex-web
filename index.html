@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vertex Web — небольшие адаптивные сайты и интерактивные интерфейсы. Первые проекты от 500 рублей.">
+  <meta name="theme-color" content="#101218">
+  <title>Vertex Web — сайты и интерфейсы</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Vertex Web — главная"><span class="brand-mark" aria-hidden="true">V<span>.</span></span> vertex<span class="brand-muted">web</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Меню <span aria-hidden="true">+</span></button>
+      <nav id="navigation" aria-label="Основное меню">
+        <a href="#services">Услуги</a>
+        <a href="#work">Работы</a>
+        <a href="#about">Обо мне</a>
+        <a href="#contact" class="nav-cta">Обсудить проект <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot"></span> Независимая веб-разработка</p>
+        <h1>Сайты, которые<br> <span>работают.</span></h1>
+        <p class="hero-description">Создаю простые, аккуратные и адаптивные сайты для небольших проектов. Помогу превратить вашу идею в первую рабочую веб-страницу.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#services">Выбрать услугу <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="#work">Смотреть демо <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="hero-note">Первый проект — от <strong>500 ₽</strong>. Без платных зависимостей.</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="design-board">
+          <div class="browser-bar"><span></span><span></span><span></span><div>vertexweb / interface</div><b>↗</b></div>
+          <div class="board-content">
+            <div class="visual-nav"><b>V.</b><div><i></i><i></i><i></i></div></div>
+            <div class="visual-main">
+              <div><small>WEB DEVELOPMENT</small><strong>From idea<br>to <em>web.</em></strong><div class="skeleton"></div><div class="skeleton short"></div><span class="visual-btn">Get started ↗</span></div>
+              <div class="orbit"><div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div><div class="orbit-ring ring-three"></div><div class="orbit-center">&lt;/&gt;</div><div class="orbit-dot"></div></div>
+            </div>
+            <div class="visual-footer"><div><b>01</b><span>Design</span></div><div><b>02</b><span>Code</span></div><div><b>03</b><span>Launch</span></div></div>
+          </div>
+        </div>
+        <div class="float-card"><span class="float-icon">✓</span><div><b>Адаптивный дизайн</b><small>Desktop · Mobile</small></div></div>
+        <div class="float-tag">HTML / CSS / JS</div>
+      </div>
+    </section>
+
+    <section class="section container" id="services">
+      <div class="section-heading"><div><p class="eyebrow">Услуги</p><h2>Что могу сделать</h2></div><p>Фиксированный объём работы заранее. Итоговая стоимость зависит от задачи.</p></div>
+      <div class="service-grid">
+        <article class="service featured">
+          <div class="service-top"><span class="service-icon" aria-hidden="true">↗</span><span class="pill">Стартовый пакет</span></div>
+          <h3>Сайт-визитка</h3>
+          <p>Одна страница для мастера, небольшого бизнеса или личного проекта.</p>
+          <ul><li>До 3 блоков</li><li>Мобильная версия</li><li>Одна серия правок</li></ul>
+          <div class="price">500 <small>₽</small></div>
+          <button class="button primary order" data-service="Сайт-визитка" data-price="500 ₽" type="button">Обсудить заказ <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="service">
+          <div class="service-top"><span class="service-icon" aria-hidden="true">▤</span></div>
+          <h3>Лендинг</h3>
+          <p>Страница для презентации услуги, продукта или мероприятия.</p>
+          <ul><li>До 5 блоков</li><li>Адаптивная вёрстка</li><li>Кнопки и навигация</li></ul>
+          <div class="price"><small>от</small> 1 000 <small>₽</small></div>
+          <button class="button secondary order" data-service="Лендинг" data-price="от 1 000 ₽" type="button">Обсудить заказ <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="service">
+          <div class="service-top"><span class="service-icon" aria-hidden="true">&lt;/&gt;</span></div>
+          <h3>Правки и интерактив</h3>
+          <p>Небольшие изменения существующего сайта, без переделки всего проекта.</p>
+          <ul><li>Исправление простой ошибки</li><li>Калькулятор или кнопка</li><li>Обновление одного блока</li></ul>
+          <div class="price"><small>от</small> 500 <small>₽</small></div>
+          <button class="button secondary order" data-service="Правки и интерактив" data-price="от 500 ₽" type="button">Обсудить заказ <span aria-hidden="true">↗</span></button>
+        </article>
+      </div>
+      <p class="fineprint">Цены — стартовые предложения. Домен, хостинг, сторонние сервисы и создание контента не включены.</p>
+    </section>
+
+    <section class="section container" id="work">
+      <div class="section-heading"><div><p class="eyebrow">Портфолио</p><h2>Примеры работ</h2></div><p>Демонстрационные проекты, созданные для портфолио. Не коммерческие заказы.</p></div>
+      <div class="work-grid">
+        <article class="work-card">
+          <button type="button" class="preview cafe-preview" data-demo="cafe" aria-label="Открыть демо сайта кофейни">
+            <div class="mini-cafe">
+              <div class="mini-top"><b>morning.</b><span>Меню&nbsp;&nbsp; О нас</span></div>
+              <div class="mini-cafe-body"><div><small>МАЛЕНЬКАЯ КОФЕЙНЯ</small><strong>Время<br>для кофе.</strong><span>Смотреть меню ↗</span></div><div class="coffee-art"><div class="coffee-saucer"><div class="coffee-cup"><div class="coffee-foam">♡</div></div></div></div></div>
+              <div class="mini-cafe-bottom">Хороший день начинается здесь.</div>
+            </div>
+            <span class="preview-open" aria-hidden="true">↗</span>
+          </button>
+          <div class="work-info"><div class="tags"><span>Лендинг</span><span>Адаптив</span></div><h3>Morning Coffee</h3><p>Мини-сайт вымышленной кофейни с переключаемым меню.</p><button class="text-button" type="button" data-demo="cafe">Открыть демо ↗</button></div>
+        </article>
+        <article class="work-card">
+          <button type="button" class="preview calc-preview" data-demo="calc" aria-label="Открыть демо калькулятора стоимости">
+            <div class="mini-calc"><div class="mini-top"><b>estimate<span>.</span></b><span>CALCULATOR</span></div><h4>Стоимость проекта</h4><div class="mini-input">Лендинг <span>⌄</span></div><div class="mini-line"><span>Количество блоков</span><b>3</b></div><div class="mini-range"><i></i></div><div class="mini-total"><small>ПРИМЕРНАЯ ЦЕНА</small><strong>1 000 ₽</strong></div></div>
+            <span class="preview-open" aria-hidden="true">↗</span>
+          </button>
+          <div class="work-info"><div class="tags"><span>JavaScript</span><span>Калькулятор</span></div><h3>Estimate</h3><p>Интерактивный расчёт ориентировочной стоимости услуги.</p><button class="text-button" type="button" data-demo="calc">Открыть демо ↗</button></div>
+        </article>
+        <article class="work-card">
+          <button type="button" class="preview tasks-preview" data-demo="tasks" aria-label="Открыть демо списка задач">
+            <div class="mini-tasks"><div class="mini-top"><b>focus<span>.</span></b><span>MY TASKS</span></div><h4>Мой день</h4><div class="mini-task done">✓ <span>Составить план</span></div><div class="mini-task">□ <span>Сделать макет</span></div><div class="mini-task">□ <span>Проверить сайт</span></div><div class="mini-progress"><i></i></div><small>1 из 3 выполнено</small></div>
+            <span class="preview-open" aria-hidden="true">↗</span>
+          </button>
+          <div class="work-info"><div class="tags"><span>JavaScript</span><span>Приложение</span></div><h3>Focus</h3><p>Список задач с добавлением, удалением и сохранением.</p><button class="text-button" type="button" data-demo="tasks">Открыть демо ↗</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="about-panel">
+        <div><p class="eyebrow">Обо мне</p><h2>Маленькие проекты.<br>Внимание к деталям.</h2><p>Я начинающий веб-разработчик. Изучаю HTML, CSS и JavaScript, создаю учебные проекты и берусь за небольшие задачи, с которыми могу справиться. Использую ИИ как помощника и проверяю результат.</p><div class="stack"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>VS Code</span></div></div>
+        <div class="process"><h3>Как проходит работа</h3><ol><li><b>01</b><div><strong>Обсуждаем задачу</strong><small>Цель, содержание, сроки и стоимость.</small></div></li><li><b>02</b><div><strong>Создаю страницу</strong><small>Показываю рабочий вариант для проверки.</small></div></li><li><b>03</b><div><strong>Вношу согласованные правки</strong><small>Передаю исходники и инструкцию.</small></div></li></ol></div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-panel">
+        <div class="contact-copy"><p class="eyebrow"><span class="dot"></span> Контакты</p><h2>Есть идея?<br><span>Давайте обсудим.</span></h2><p>Опишите задачу, её объём и желаемый срок. Я оценю, смогу ли помочь, и предложу стоимость.</p><div id="contact-link-area"><p class="contact-note">Контакт для связи пока не указан.</p></div></div>
+        <form id="brief-form">
+          <h3>Подготовить сообщение</h3>
+          <label for="service-select">Что нужно сделать?</label>
+          <select id="service-select" name="service"><option>Сайт-визитка</option><option>Лендинг</option><option>Правки и интерактив</option><option>Другая задача</option></select>
+          <label for="description">Краткое описание</label>
+          <textarea id="description" name="description" rows="4" maxlength="1000" placeholder="Например: сайт для небольшой студии, 3 блока, кнопка связи" required></textarea>
+          <label for="deadline">Желаемый срок (необязательно)</label>
+          <input id="deadline" name="deadline" maxlength="100" placeholder="Например, к следующей неделе">
+          <button class="button primary" type="submit">Скопировать заявку <span aria-hidden="true">↗</span></button>
+          <p class="fineprint">Сообщение копируется в буфер обмена, а не отправляется автоматически. Не указывайте пароли или личные данные.</p>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="container footer"><a class="brand" href="#"><span class="brand-mark" aria-hidden="true">V<span>.</span></span> vertex<span class="brand-muted">web</span></a><p>Учебное портфолио · HTML, CSS, JS</p><a href="#main">Наверх ↑</a></footer>
+  <dialog id="demo-dialog" aria-labelledby="demo-title">
+    <div class="dialog-shell">
+      <div class="dialog-header"><div><p class="eyebrow">Интерактивное демо</p><h2 id="demo-title"></h2></div><button id="dialog-close" class="close-button" type="button" aria-label="Закрыть демо">×</button></div>
+      <div id="demo-content"></div>
+      <p class="fineprint">Демонстрация работает локально. Реальные покупки и отправка заказов не выполняются.</p>
+    </div>
+  </dialog>
+</body>
+</html>
